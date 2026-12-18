@@ -1,0 +1,21 @@
+void TEST_PARSER() {
+    // Placeholder for parser test
+    printf("Parser test suite initialized.");
+}
+
+void TEST_BYTECODE() {
+    // Placeholder for bytecode test
+    printf("Bytecode test suite initialized.");
+}
+
+int main() {
+    // Entry point for the application
+    printf("Starting recursive-descent-ast-vm...
+");
+
+    // Run test suites
+    TEST_PARSER();
+    TEST_BYTECODE();
+
+    return 0;
+}

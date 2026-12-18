@@ -1,0 +1,9 @@
+int main() {
+    // Test suite for parser
+    TEST_PARSER;
+
+    // Test suite for bytecode interpreter
+    TEST_BYTECODE;
+
+    return 0;
+}
